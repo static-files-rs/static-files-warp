@@ -20,3 +20,5 @@ jobs:
       - uses: dtolnay/rust-toolchain@1.99.1
       - run: cargo test ${{ matrix.features }}
       - run: cargo fmt --all -- --check
+      - run: cargo build --manifest-path examples/demo/Cargo.toml
+      - run: cargo fmt --manifest-path examples/demo/Cargo.toml --all -- --check

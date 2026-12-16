@@ -1,0 +1,14 @@
+[package]
+name = "static-files-warp-demo"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+static-files = "0.3.1"
+static-files-warp = { path = "../.." }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+warp = { version = "0.4", features = ["server"] }
+
+[build-dependencies]
+static-files = "0.3.1"
