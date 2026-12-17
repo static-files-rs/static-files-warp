@@ -14,11 +14,11 @@ Warp filter integration for embedding and serving [`static-files`](https://crate
 ```toml
 [dependencies]
 warp = { version = "0.4", features = ["server"] }
-static-files = "0.3.1"
+static-files = "0.3.2"
 static-files-warp = "0.4"
 
 [build-dependencies]
-static-files = "0.3.1"
+static-files = "0.3.2"
 ```
 
 For the legacy `static-files` 0.2 API:
