@@ -1,10 +1,10 @@
-//! Warp filter for `static-files` embedded resources.
+//! [`warp`] filter for [`static-files`](https://docs.rs/static-files/0.3.3/static_files/) embedded resources.
 //!
 //! # Compatibility
 //!
 //! Incompatible `static-files` releases are supported through additive Cargo
 //! features (`static-files-02`, `static-files-03`, ...). The crate version
-//! tracks the supported `warp` major/minor line.
+//! tracks the supported [`warp`] major/minor line.
 
 mod compat;
 
@@ -28,7 +28,7 @@ pub use compat::{
 
 const EMPTY_BODY: &[u8] = &[];
 
-/// Warp filter serving embedded static resources.
+/// [`warp`] filter serving embedded static resources.
 pub struct ResourceFiles<C = DefaultResourceFiles> {
     path: String,
     files: Arc<C>,
