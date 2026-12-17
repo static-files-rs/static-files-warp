@@ -1,4 +1,4 @@
-//! [`warp`] filter for [`static-files`](https://docs.rs/static-files/0.3.4/static_files/) embedded resources.
+//! [`warp`] filter for [`static-files`](https://docs.rs/static-files/0.3.5/static_files/) embedded resources.
 //!
 //! # Compatibility
 //!

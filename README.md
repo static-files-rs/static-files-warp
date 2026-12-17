@@ -14,11 +14,11 @@
 ```toml
 [dependencies]
 warp = { version = "0.4", features = ["server"] }
-static-files = "0.3.4"
+static-files = "0.3.5"
 static-files-warp = "0.4"
 
 [build-dependencies]
-static-files = "0.3.4"
+static-files = "0.3.5"
 ```
 
 For the legacy `static-files` 0.2 API:
