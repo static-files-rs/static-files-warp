@@ -1,6 +1,6 @@
 [package]
 name = "static-files-warp"
-version = "0.4.4"
+version = "0.4.5"
 authors = ["Alexander Korolev <alexander.korolev.germany@gmail.com>"]
 edition = "2021"
 rust-version = "1.78"
