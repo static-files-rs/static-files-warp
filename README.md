@@ -59,7 +59,7 @@ For the default root mount without SPA fallback, `static_files_warp::resource_fi
 
 ## Runnable example
 
-A full demo with `build.rs` and embedded assets is in [`examples/demo`](https://github.com/kilork/static-files-warp/tree/main/examples/demo):
+A full demo with `build.rs` and embedded assets is in [`examples/demo`](https://github.com/static-files-rs/static-files-warp/tree/main/examples/demo):
 
 ```bash
 cd examples/demo
