@@ -1,11 +1,11 @@
 # static-files-warp
 
-[Warp](https://docs.rs/warp/0.4/warp/) filter integration for embedding and serving [`static-files`](https://docs.rs/static-files/0.3.3/static_files/) resources.
+[Warp](https://crates.io/crates/warp) filter integration for embedding and serving [`static-files`](https://crates.io/crates/static-files) resources.
 
 ## Features
 
 - Embeds static assets through `static-files` and `build.rs`.
-- Converts `ResourceFiles` into a [Warp](https://docs.rs/warp/0.4/warp/) [`Filter`](https://docs.rs/warp/0.4/warp/trait.Filter.html) via `into_filter()` or `resource_files()`.
+- Converts `ResourceFiles` into a [Warp](https://crates.io/crates/warp) [`Filter`](https://docs.rs/warp/0.4/warp/trait.Filter.html) via `into_filter()` or `resource_files()`.
 - ETag/conditional request handling, `GET`/`HEAD`, index resolution, and SPA fallback.
 - Explicit `static-files` 0.2/0.3 compatibility features.
 
@@ -14,11 +14,11 @@
 ```toml
 [dependencies]
 warp = { version = "0.4", features = ["server"] }
-static-files = "0.3.3"
+static-files = "0.3.4"
 static-files-warp = "0.4"
 
 [build-dependencies]
-static-files = "0.3.3"
+static-files = "0.3.4"
 ```
 
 For the legacy `static-files` 0.2 API:
@@ -85,7 +85,7 @@ curl -i -X POST http://127.0.0.1:8080/       # 405 Method Not Allowed
 
 ## Version compatibility
 
-- Crate version tracks the [`warp`](https://docs.rs/warp/0.4/warp/) line (`0.4.x` for [`warp`](https://docs.rs/warp/0.4/warp/) `0.4.x`).
+- Crate version tracks the [`warp`](https://crates.io/crates/warp) line (`0.4.x` for [`warp`](https://crates.io/crates/warp) `0.4.x`).
 - Default feature: `static-files-03`; optional legacy feature: `static-files-02`.
 - Incompatible `static-files` lines are additive features; changing the default or removing one is a breaking version change.
 
